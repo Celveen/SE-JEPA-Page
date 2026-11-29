@@ -131,7 +131,8 @@ video.animation { pointer-events: none; background: var(--paper); }
 }
 .opening-primary:hover { color: var(--ink); background: var(--paper); text-decoration: none; }
 .opening-resources { gap: .36rem; }
-.opening-resources button { min-height: 38px; padding: .3rem .67rem; border: 1px dashed var(--control-border); border-radius: 5px; background: var(--paper); font-size: .875rem; font-weight: 550; }
+.opening-resources :is(button, a) { min-height: 38px; padding: .3rem .67rem; border: 1px dashed var(--control-border); border-radius: 5px; background: var(--paper); font-size: .875rem; font-weight: 550; }
+.opening-resources a { display: inline-flex; align-items: center; border-style: solid; }
 
 .opening-overview { margin-top: clamp(1.35rem, 2.55vw, 2.1rem); padding-top: .84rem; border-top: 1px solid var(--line); }
 .opening-overview-heading {
